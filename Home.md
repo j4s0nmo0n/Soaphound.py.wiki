@@ -45,6 +45,9 @@ The project started as a port of FalconForce's SoapHound .NET BloodHound ingesto
 
 ADWS is historically underrepresented in open-source offensive tooling and in SIEM detection stacks. Soaphound.py exists to document what is reachable from an attacker's Linux host when the only Microsoft management port exposed on a DC is `tcp/9389` - and, by consequence, what defenders should expect in their telemetry.
 
+### Conference Talks
+- [Hackfest 2026 — Reconnaissance AD depuis Linux](Hackfest-2026-Talk)
+
 ## Credits
 
 - Original SoapHound .NET ingestor - [FalconForce](https://github.com/FalconForceTeam/SOAPHound)
